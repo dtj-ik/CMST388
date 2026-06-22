@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project 2 Registration form</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <main>
+        <h1>Registration Form</h1>
+        <form id="registrationForm" action="mailto:zsotelo@student.umgc.edu" method="post" enctype="text/plain">
+
+            <!--Displays Javascript validation error messages-->
+            <div id="errorMessages"></div>
+
+            <!--First Name Field-->
+            <div class="form-row">
+                <label for="firstName">First Name:*</label>
+                <input type="text" id="firstName" name="First Name" value="Enter first name" class="default-text">
+            </div>
+
+            <!--Last Name Field-->
+            <div class="form-row">
+                <label for="lastName">Last Name:*</label>
+                <input type="text" id="lastName" name="Last Name" value="Enter last name" class="default-text">
+            </div>
+
+            <!--Street Address Field-->
+            <div class="form-row">
+                <label for="address">Address:*</label>
+                <input type="text" id="address" name="Address">
+            </div>
+
+            <!--City Field-->
+            <div class="form-row">
+                <label for="city">City:*</label>
+                <input type="text" id="city" name="City">
+            </div>
+
+            <!--State Dropdown-->
+            <div class="form-row">
+                <label for="state">State:*</label>
+                <select id="state" name="State">
+                    <option value="">--Select--</option>
+                    <option value="AL">ALABAMA</option>
+                    <option value="AK">ALASKA</option>
+                    <option value="AZ">ARIZONA</option>
+                    <option value="AR">ARKANSAS</option>
+                    <option value="CA">CALIFORNIA</option>
+                    <option value="CO">COLORADO</option>
+                    <option value="CT">CONNECTICUT</option>
+                    <option value="DE">DELAWARE</option>
+                    <option value="FL">FLORIDA</option>
+                    <option value="GA">GEORGIA</option>
+                    <option value="HI">HAWAII</option>
+                    <option value="ID">IDAHO</option>
+                    <option value="IL">ILLINOIS</option>
+                    <option value="IN">INDIANA</option>
+                    <option value="IA">IOWA</option>
+                    <option value="KS">KANSAS</option>
+                    <option value="KY">KENTUCKY</option>
+                    <option value="LA">LOUISIANA</option>
+                    <option value="ME">MAINE</option>
+                    <option value="MD">MARYLAND</option>
+                    <option value="MA">MASSACHUSETTS</option>
+                    <option value="MI">MICHIGAN</option>
+                    <option value="MN">MINNESOTA</option>
+                    <option value="MS">MISSISSIPPI</option>
+                    <option value="MO">MISSOURI</option>
+                    <option value="MT">MONTANA</option>
+                    <option value="NE">NEBRASKA</option>
+                    <option value="NV">NEVADA</option>
+                    <option value="NH">NEW HAMPSHIRE</option>
+                    <option value="NJ">NEW JERSEY</option>
+                    <option value="NM">NEW MEXICO</option>
+                    <option value="NY">NEW YORK</option>
+                    <option value="NC">NORTH CAROLINA</option>
+                    <option value="ND">NORTH DAKOTA</option>
+                    <option value="OH">OHIO</option>
+                    <option value="OK">OKLAHOMA</option>
+                    <option value="OR">OREGON</option>
+                    <option value="PA">PENNSYLVANIA</option>
+                    <option value="RI">RHODE ISLAND</option>
+                    <option value="SC">SOUTH CAROLINA</option>
+                    <option value="SD">SOUTH DAKOTA</option>
+                    <option value="TN">TENNESSEE</option>
+                    <option value="TX">TEXAS</option>
+                    <option value="UT">UTAH</option>
+                    <option value="VT">VERMONT</option>
+                    <option value="VA">VIRGINIA</option>
+                    <option value="WA">WASHINGTON</option>
+                    <option value="WV">WEST VIRGINIA</option>
+                    <option value="WI">WISCONSIN</option>
+                    <option value="WY">WYOMING</option>
+                </select>
+            </div>
+
+            <!--ZIP Code Field-->
+            <div class="form-row">
+                <label for="zipCode">Zip Code:*</label>
+                <input type="text" id="zipCode" name="Zip Code" maxlength="5"> 
+            </div>
+
+            <!--Phone Number Fields-->
+            <div class="form-row">
+                <label for="areaCode">Phone:*</label>
+                <div class="phone-inputs">
+                    <input type="text" id="areaCode" name="Area Code" maxlength="3" class="small-input">
+                    <input type="text" id="phoneNumber" name="Phone Number" maxlength="7">
+                </div>
+            </div>
+
+            <!--EMAIL Field-->
+            <div class="form-row">
+                <label for="email">Email:*</label>
+                <input type="text" id="email" name="Email">
+            </div>
+
+            <!--Confirm EMAIL Field-->
+            <div class="form-row">
+                <label for="confirmEmail">Confirm E-mail:*</label>
+                <input type="text" id="confirmEmail" name="Confirm Email">
+            </div>
+
+            <!--Meal Preference Buttons-->
+            <div class="form-row">
+                <label>Meal Preference:*</label>
+                <div class="option-group">
+                    <label><input type="radio" name="Meal Preference" value="Vegan">Vegan</label>
+                    <label><input type="radio" name="Meal Preference" value="Vegetarian">Vegetarian</label>
+                    <label><input type="radio" name="Meal Preference" value="Non-Vegetarian">Non-Vegetarian</label>
+                </div>
+            </div>
+
+            <!--Contact Method Checkboxes-->
+            <div class="form-row">
+                <label>Contact Method:*</label>
+                <div class="option-group">
+                    <label><input type="checkbox" name="Contact Method" value="Phone">Phone</label>
+                    <label><input type="checkbox" name="Contact Method" value="Email">Email</label>
+                    <label><input type="checkbox" name="Contact Method" value="Mail">Mail</label>
+                    <label><input type="checkbox" name="Contact Method" value="LinkedIn">LinkedIn</label>
+                </div>
+            </div>
+
+            <!--Optional Comments Field-->
+            <div class="form-row">
+                <label for="comments">Comments:</label>
+                <textarea id="comments" name="Comments" maxlength="250"></textarea>
+            </div>
+
+            <!--Submit And Reset Buttons-->
+            <div class="button-row">
+                <button type="submit">Submit</button>
+                <button type="reset">Reset</button>
+            </div>
+
+        </form>
+    </main>
+    <script src="/project2/js/script.js"></script>
+</body>
+</html>

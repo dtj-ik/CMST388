@@ -1,0 +1,170 @@
+/* Whole Page */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #ffffff;
+    margin:0;
+    padding:20px;
+}
+
+/* Main Form Container */
+main{
+    width: 100%;
+    max-width: 580px;
+    margin: 0 auto;
+    padding: 30px;
+    border: 1px solid #000000;
+    box-sizing: border-box;
+}
+
+/* Main Heading */
+h1 {
+    font-size: 32px;
+    margin-bottom: 25px;
+}
+
+/* Form Row */
+.form-row {
+    display: flex;
+    align-items: flex-start;
+    margin-bottom: 12px;
+}
+
+/* Left Labels */
+.form-row > label {
+    width:180px;
+    font-weight: bold;
+    padding-top: 5px;
+}
+
+/* Text Boxes, DropDowns, and Comment box */
+input[type="text"], select, textarea {
+    font-size: 16px;
+    padding: 5px;
+    border: 2px solid #000000;
+    box-sizing: border-box;
+}
+
+/* Regular Text Box Width */
+input[type="text"] {
+    width: 300px;
+}
+
+/* Default Text */
+.default-text {
+    color:#777777;
+}
+
+/* Phone Container */
+.phone-inputs {
+    display: flex;
+    gap:15px;
+    width: 300px;
+}
+
+/* Area Code Box */
+.phone-inputs .small-input {
+    width: 75px;
+    margin-right: 0;
+}
+
+/* Main Phone Number Box */
+#phoneNumber {
+    width: 210px;
+}
+
+/* State Dropdown */
+select {
+    width: 150px;
+}
+
+/* Comments Text Area */
+textarea {
+    width: 300px;
+    height: 130px;
+    resize: vertical;
+}
+
+/* Stack Buttons */
+.option-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+/* Radio Buttons And Checkbox Label */
+.option-group label {
+    font-weight: normal;
+}
+
+/* Submit And Reset Buttons Row */
+.button-row {
+    margin-top: 20px;
+    margin-left: 180px;
+}
+
+/* Buttons */
+button {
+    font-size: 16px;
+    padding: 8px 18px;
+    margin-right:15px;
+    cursor: pointer;
+}
+
+/* Error Message Box */
+#errorMessages {
+    color: #b00020;
+    background-color: #ffe6e6;
+    border: 1px solid #b00020;
+    padding: 10px;
+    margin-bottom: 15px;
+    display: none;
+}
+
+/* List Of Error Messages */
+#errorMessages ul {
+    margin: 0;
+    padding-left: 20px;
+}
+
+
+
+
+
+
+
+/* Responsive Layout */
+@media screen and (max-width: 580px) {
+    main {
+        width:100%;
+        padding: 15px;
+    }
+
+    form-row {
+        flex-direction: column;
+    }
+
+    form-row > label {
+        width: 100%;
+        margin-bottom: 5px;
+    }
+
+    input[type="text"], select, textarea {
+        width:100%;
+    }
+
+    .phone-inputs {
+        width: 100%;
+    }
+
+    .phone-inputs .small-input {
+        width: 30%;
+    }
+
+    #phoneNumber {
+        width:70%;
+    }
+
+    .button-row {
+        margin-left: 0;
+    }
+}
